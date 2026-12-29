@@ -1,0 +1,30 @@
+{
+ "utanzott_reakcio_ms": 200,
+ "sorok": [
+  {
+   "rtt": 0,
+   "kiszolgalo": 214,
+   "helyi": 212
+  },
+  {
+   "rtt": 20,
+   "kiszolgalo": 238,
+   "helyi": 208
+  },
+  {
+   "rtt": 50,
+   "kiszolgalo": 269,
+   "helyi": 209
+  },
+  {
+   "rtt": 100,
+   "kiszolgalo": 312,
+   "helyi": 212
+  },
+  {
+   "rtt": 200,
+   "kiszolgalo": 416,
+   "helyi": 207
+  }
+ ]
+}

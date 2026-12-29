@@ -1,0 +1,11 @@
+.web
+*.db
+assets/external/
+*.py[cod]
+.states
+.web/
+.states/
+__pycache__/
+kepek/
+ugyelet.db*
+reflex.lock/node_modules/

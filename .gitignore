@@ -1,0 +1,24 @@
+.DS_Store
+__pycache__/
+.venv/
+.ruff_cache/
+tiltott.txt
+04_FORRAS/kod/csomag/
+04_FORRAS/typst/belso.pdf
+# a könyvhöz használt saját eszközök
+_eszkoz/
+# a példák futás közben keletkező fájljai és telepített csomagjai
+06_PELDAK/**/.web/
+06_PELDAK/**/.states/
+06_PELDAK/**/uploaded_files/
+06_PELDAK/**/kepek/
+06_PELDAK/**/*.db*
+# a kutatási nyersanyag helyben marad; csak az ábrák és a képek adatai kivételek
+05_KUTATAS/*
+!05_KUTATAS/adat/
+!05_KUTATAS/web/
+05_KUTATAS/web/*
+!05_KUTATAS/web/commons/
+# ezek a könyv építéséhez nem kellenek
+05_KUTATAS/adat/gh_advisories.json
+05_KUTATAS/adat/osv_reflex.json

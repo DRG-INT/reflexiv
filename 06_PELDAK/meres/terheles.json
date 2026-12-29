@@ -1,0 +1,14 @@
+[
+ {"tar": "memória", "fulek": 1, "esemeny_mp": 4838, "p50_ms": 0.2, "p95_ms": 0.2, "mb": 160},
+ {"tar": "memória", "fulek": 50, "esemeny_mp": 9363, "p50_ms": 5.5, "p95_ms": 6.3, "mb": 171},
+ {"tar": "memória", "fulek": 300, "esemeny_mp": 8561, "p50_ms": 35.2, "p95_ms": 36.9, "mb": 223},
+ {"tar": "lemez", "fulek": 1, "esemeny_mp": 4742, "p50_ms": 0.2, "p95_ms": 0.2, "mb": 160},
+ {"tar": "lemez", "fulek": 50, "esemeny_mp": 9175, "p50_ms": 5.6, "p95_ms": 6.6, "mb": 171},
+ {"tar": "lemez", "fulek": 300, "esemeny_mp": 8295, "p50_ms": 36.2, "p95_ms": 38.4, "mb": 223},
+ {"tar": "Redis, 1 folyamat", "fulek": 1, "esemeny_mp": 1562, "p50_ms": 0.6, "p95_ms": 0.7, "mb": 161},
+ {"tar": "Redis, 1 folyamat", "fulek": 50, "esemeny_mp": 3116, "p50_ms": 15.8, "p95_ms": 17.6, "mb": 172},
+ {"tar": "Redis, 1 folyamat", "fulek": 300, "esemeny_mp": 2513, "p50_ms": 97.9, "p95_ms": 277.8, "mb": 222},
+ {"tar": "Redis, több folyamat", "fulek": 1, "esemeny_mp": 1588, "p50_ms": 0.6, "p95_ms": 0.7, "mb": 703},
+ {"tar": "Redis, több folyamat", "fulek": 50, "esemeny_mp": 5576, "p50_ms": 2.8, "p95_ms": 37.9, "mb": 726},
+ {"tar": "Redis, több folyamat", "fulek": 300, "esemeny_mp": 6372, "p50_ms": 14.4, "p95_ms": 201.2, "mb": 783}
+]

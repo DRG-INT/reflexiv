@@ -1,0 +1,7 @@
+line-length = 200
+exclude = [".web", "alembic"]
+
+[lint]
+select = ["E", "F", "I", "B", "UP", "SIM", "RUF", "S", "ASYNC", "PT"]
+# E501: a böngészőbe szánt JavaScript egy sorban áll. S603, S607, S310: a mérések saját gépen, saját programokat indítanak
+ignore = ["RUF001", "RUF002", "RUF003", "S101", "S311", "E305", "I001", "RUF012", "E303", "E402", "S603", "S607", "S310", "E501"]

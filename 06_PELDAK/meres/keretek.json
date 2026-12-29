@@ -1,0 +1,38 @@
+[
+ {
+  "nev": "Reflex",
+  "indulas_mp": 1.95,
+  "bajt": 352045,
+  "keres": 13,
+  "kattintas_ms_0": 6.6,
+  "kattintas_ms_100": 112.2,
+  "memoria_mb": 115
+ },
+ {
+  "nev": "Streamlit",
+  "indulas_mp": 0.38,
+  "bajt": 2877303,
+  "keres": 12,
+  "kattintas_ms_0": 47.2,
+  "kattintas_ms_100": 157.5,
+  "memoria_mb": 88
+ },
+ {
+  "nev": "NiceGUI",
+  "indulas_mp": 0.39,
+  "bajt": 520696,
+  "keres": 16,
+  "kattintas_ms_0": 7.6,
+  "kattintas_ms_100": 110.9,
+  "memoria_mb": 96
+ },
+ {
+  "nev": "Dash",
+  "indulas_mp": 0.24,
+  "bajt": 1158216,
+  "keres": 14,
+  "kattintas_ms_0": 20.5,
+  "kattintas_ms_100": 125.4,
+  "memoria_mb": 55
+ }
+]

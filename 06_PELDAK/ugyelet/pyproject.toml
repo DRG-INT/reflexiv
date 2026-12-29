@@ -1,0 +1,15 @@
+[tool.pytest.ini_options]
+testpaths = ["proba"]
+addopts = "-q -p no:cacheprovider"
+
+[tool.ruff]
+line-length = 200
+exclude = [".web", "alembic"]
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B", "UP", "SIM", "RUF", "S", "ASYNC", "PT"]
+ignore = ["RUF001", "RUF002", "RUF003", "S101", "S311", "E305", "I001", "RUF012", "E303", "E402"]
+
+[tool.pyright]
+include = ["ugyelet"]
+typeCheckingMode = "basic"
